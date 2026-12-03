@@ -4,15 +4,9 @@
 &#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Poppins&size=25&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=800&lines=Computer+Science+Undergraduate;Aspiring+Data+Analyst;Machine+Learning+Enthusiast;Artificial+Intelligence+Explorer;Python+Developer;Passionate+Problem+Solver](https://readme-typing-svg.demolab.com?font=Poppins\&size=25\&duration=3000\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=800\&lines=Computer+Science+Undergraduate;Aspiring+Data+Analyst;Machine+Learning+Enthusiast;Artificial+Intelligence+Explorer;Python+Developer;Passionate+Problem+Solver)" alt="Typing SVG" />
 \</p>
 
-\<h3 align="center">
-&#x20; 📊 Data Analytics | 🤖 Artificial Intelligence | 💻 Software Development
-\</h3>
+\<h3 align="center">   📊 Data Analytics | 🤖 Artificial Intelligence | 💻 Software Development \</h3>
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Focus-Data%20Analytics-blue?style=for-the-badge](https://img.shields.io/badge/Focus-Data%20Analytics-blue?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Interest-Machine%20Learning-orange?style=for-the-badge](https://img.shields.io/badge/Interest-Machine%20Learning-orange?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Passion-Artificial%20Intelligence-purple?style=for-the-badge](https://img.shields.io/badge/Passion-Artificial%20Intelligence-purple?style=for-the-badge)" />
-\</p>
+\<p align="center">   \<img src="[https://img.shields.io/badge/Focus-Data%20Analytics-blue?style=for-the-badge](https://img.shields.io/badge/Focus-Data%20Analytics-blue?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Interest-Machine%20Learning-orange?style=for-the-badge](https://img.shields.io/badge/Interest-Machine%20Learning-orange?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Passion-Artificial%20Intelligence-purple?style=for-the-badge](https://img.shields.io/badge/Passion-Artificial%20Intelligence-purple?style=for-the-badge)" /> \</p>
 
 ---
 
@@ -34,15 +28,11 @@
 
 ### 💻 Programming Languages
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,java,cpp](https://skillicons.dev/icons?i=python,java,cpp)" />
-\</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=python,java,cpp](https://skillicons.dev/icons?i=python,java,cpp)" /> \</p>
 
 ### 📊 Data Analytics & Visualization
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=numpy,pandas,matplotlib](https://skillicons.dev/icons?i=numpy,pandas,matplotlib)" />
-\</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=numpy,pandas,matplotlib](https://skillicons.dev/icons?i=numpy,pandas,matplotlib)" /> \</p>
 
 - Data Cleaning and Preprocessing
 - Exploratory Data Analysis (EDA)
@@ -53,11 +43,7 @@
 
 ### 🤖 Artificial Intelligence & Machine Learning
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=tensorflow,sklearn](https://skillicons.dev/icons?i=tensorflow,sklearn)" />
-&#x20; \<img src="[https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white](https://img.shields.io/badge/Keras-D00000?style=for-the-badge\&logo=keras\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/YOLO-Object%20Detection-111F68?style=for-the-badge](https://img.shields.io/badge/YOLO-Object%20Detection-111F68?style=for-the-badge)" />
-\</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=tensorflow,sklearn](https://skillicons.dev/icons?i=tensorflow,sklearn)" />   \<img src="[https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white](https://img.shields.io/badge/Keras-D00000?style=for-the-badge\&logo=keras\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/YOLO-Object%20Detection-111F68?style=for-the-badge](https://img.shields.io/badge/YOLO-Object%20Detection-111F68?style=for-the-badge)" /> \</p>
 
 - Supervised and Unsupervised Learning
 - Classification and Prediction
@@ -71,10 +57,7 @@
 
 ### 🗄️ Database Management
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mysql](https://skillicons.dev/icons?i=mysql)" />
-&#x20; \<img src="[https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=postgresql\&logoColor=white)" />
-\</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=mysql](https://skillicons.dev/icons?i=mysql)" />   \<img src="[https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=postgresql\&logoColor=white)" /> \</p>
 
 - SQL Fundamentals
 - Database Management
@@ -82,12 +65,7 @@
 
 ### 🔧 Developer Tools & Platforms
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,jupyter](https://skillicons.dev/icons?i=git,github,vscode,jupyter)" />
-&#x20; \<img src="[https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white](https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge\&logo=googlecolab\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge\&logo=kaggle\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Salesforce-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white](https://img.shields.io/badge/Salesforce-00A1E0?style=for-the-badge\&logo=salesforce\&logoColor=white)" />
-\</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,jupyter](https://skillicons.dev/icons?i=git,github,vscode,jupyter)" />   \<img src="[https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white](https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge\&logo=googlecolab\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge\&logo=kaggle\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Salesforce-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white](https://img.shields.io/badge/Salesforce-00A1E0?style=for-the-badge\&logo=salesforce\&logoColor=white)" /> \</p>
 
 ---
 
@@ -173,9 +151,14 @@
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=KanishkaSuresh-ai&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=KanishkaSuresh-ai\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" alt="GitHub Stats" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=KanishkaSuresh-ai&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=KanishkaSuresh-ai\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages" /> \</p>
+\<p align="center">
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=KanishkaSuresh-ai&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=KanishkaSuresh-ai\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" alt="GitHub Stats" />
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=KanishkaSuresh-ai&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=KanishkaSuresh-ai\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages" />
+\</p>
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=KanishkaSuresh-ai&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=KanishkaSuresh-ai\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak" /> \</p>
+\<p align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=KanishkaSuresh-ai&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=KanishkaSuresh-ai\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak" />
+\</p>
 
 ---
 
@@ -189,34 +172,21 @@
 
 ## 🌐 Connect With Me
 
-\<p align="center">   \<a href="[https://github.com/KanishkaSuresh-ai](https://github.com/KanishkaSuresh-ai)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/kanishka-s-18930b261/](https://www.linkedin.com/in/kanishka-s-18930b261/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a> \</p>
+\<p align="center">
+&#x20; \<a href="[https://github.com/KanishkaSuresh-ai](https://github.com/KanishkaSuresh-ai)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />
+&#x20; \</a>
+&#x20; \<a href="[https://www.linkedin.com/in/kanishka-s-18930b261/](https://www.linkedin.com/in/kanishka-s-18930b261/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />
+&#x20; \</a>
+\</p>
 
 ---
 
-\<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=KanishkaSuresh-ai&label=PROFILE%20VIEWS&color=36BCF7&style=flat-square](https://komarev.com/ghpvc/?username=KanishkaSuresh-ai\&label=PROFILE%20VIEWS\&color=36BCF7\&style=flat-square)" alt="Profile Views" />
-\</p>
+\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=KanishkaSuresh-ai&label=PROFILE%20VIEWS&color=36BCF7&style=flat-square](https://komarev.com/ghpvc/?username=KanishkaSuresh-ai\&label=PROFILE%20VIEWS\&color=36BCF7\&style=flat-square)" alt="Profile Views" /> \</p>
 
-\<h3 align="center">
-&#x20; ✨ Learn | Explore | Build | Grow
-\</h3>
+\<h3 align="center">   ✨ Learn | Explore | Build | Grow \</h3>
 
 \<p align="center">
 &#x20; \<i>"Turning curiosity into knowledge and knowledge into meaningful solutions."\</i>
 \</p>
-## Hi there 👋
-
-<!--
-**KanishkaSuresh-ai/KanishkaSuresh-ai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
